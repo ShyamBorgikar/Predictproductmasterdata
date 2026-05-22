@@ -1,0 +1,76 @@
+{
+  "summary": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0,
+    "score": 100
+  },
+  "sections": [
+    {
+      "name": "CAP Tests",
+      "marker": "cap_tests",
+      "total": 11,
+      "passed": 11,
+      "failed": 0,
+      "skipped": 0,
+      "score": 100,
+      "tests": [
+        {
+          "name": "PutawayPredictorService â custom handler logic getProductAttributes returns product attributes for a known mock product",
+          "outcome": "passed",
+          "duration": 0.057
+        },
+        {
+          "name": "PutawayPredictorService â custom handler logic getProductAttributes returns 404 for an unknown product",
+          "outcome": "passed",
+          "duration": 0.028
+        },
+        {
+          "name": "PutawayPredictorService â custom handler logic getProductAttributes rejects when productId is missing",
+          "outcome": "passed",
+          "duration": 0.006
+        },
+        {
+          "name": "PutawayPredictorService â custom handler logic getProductAttributes rejects when plant is missing",
+          "outcome": "passed",
+          "duration": 0.006
+        },
+        {
+          "name": "PutawayPredictorService â custom handler logic predictPutawayIndicator returns prediction result with correct structure (mock AI Core)",
+          "outcome": "passed",
+          "duration": 0.015
+        },
+        {
+          "name": "PutawayPredictorService â custom handler logic predictPutawayIndicator propagates AI Core failure as 502",
+          "outcome": "passed",
+          "duration": 0.009
+        },
+        {
+          "name": "PutawayPredictorService â custom handler logic predictPutawayIndicator rejects when productId is missing",
+          "outcome": "passed",
+          "duration": 0.004
+        },
+        {
+          "name": "PutawayPredictorService â custom handler logic confirmPrediction returns true for a valid confirmation in mock mode",
+          "outcome": "passed",
+          "duration": 0.004
+        },
+        {
+          "name": "PutawayPredictorService â custom handler logic confirmPrediction rejects when confirmedIndicator is empty",
+          "outcome": "passed",
+          "duration": 0.005
+        },
+        {
+          "name": "PutawayPredictorService â custom handler logic confirmPrediction rejects when confirmedIndicator is whitespace only",
+          "outcome": "passed",
+          "duration": 0.004
+        },
+        {
+          "name": "PutawayPredictorService â custom handler logic confirmPrediction rejects when productId is missing",
+          "outcome": "passed",
+          "duration": 0.004
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+node_modules
+app/react-ui/node_modules
+gen
+.git
+test_report.json
+*.log

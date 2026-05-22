@@ -1,0 +1,12 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: putaway-control-indicator-predictor-e8ffd
+  version: 1.0.0
+  description: >
+    BTP CAP extension that predicts putaway control indicators on S/4HANA product
+    master records using the SAP RPT-1 model hosted on SAP AI Core.
+
+assets:
+  - ref: ./assets/putaway-control-indicator-predictor-cap/asset.yaml
